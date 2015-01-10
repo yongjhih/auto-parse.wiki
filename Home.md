@@ -27,6 +27,7 @@ public abstract class ParseGameScore extends ParseObject implements Parcelable {
 The generated code about getter:
 
 ```java
+public class AutoParse_ParseGameScore extends ParseGameScore {
 ...
   @Override
   public Integer score() {
@@ -35,6 +36,21 @@ The generated code about getter:
 
   public int _get(String key, Integer selector) {
     return this.parseObject.getInt(key);
+  }
+...
+```
+
+The generated code about setter of commit():
+
+```java
+public class AutoParse_ParseGameScore extends ParseGameScore {
+...
+  @Override
+  public ParseGameScore commit() {
+    ...
+    this.parseObject.put("score", this.score);
+    ...
+    return (ParseGameScore) this;
   }
 ...
 ```
