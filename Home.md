@@ -24,7 +24,7 @@ public abstract class ParseGameScore extends ParseObject implements Parcelable {
 }
 ```
 
-auto-parse scans all abstract methods in classes with @AutoPase:
+auto-parse scans all abstract methods in classes with @AutoParse:
 
 ```java
   public abstract Integer score();
