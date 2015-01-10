@@ -25,7 +25,9 @@ public abstract class ParseGameScore extends ParseObject implements Parcelable {
 ```
 
 The generated code about getter:
+
 ```java
+...
   @Override
   public Integer score() {
     return _get("score", (Integer) null); // selector via overloading
@@ -34,4 +36,5 @@ The generated code about getter:
   public int _get(String key, Integer selector) {
     return this.parseObject.getInt(key);
   }
+...
 ```
