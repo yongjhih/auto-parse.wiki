@@ -35,7 +35,7 @@ auto-parse scans all abstract methods in classes with @AutoPase:
 
 The generation about getter:
 
-```
+```java
   @Override
   public $type $name() {
     return _get("$name", ($type) null);
