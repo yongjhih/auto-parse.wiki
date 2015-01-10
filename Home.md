@@ -1,8 +1,8 @@
-Welcome to the auto-parse wiki!
+auto-parse is a code generator to implement setters and getters of ParseObject.
 
 ```java
 @ParseClassName("GameScore")
-@AutoParse
+@AutoParse // generate me to AutoParse_ParseGameScore.java
 public abstract class ParseGameScore extends ParseObject implements Parcelable {
 
   public abstract String playerName(); // getString("playerName");
