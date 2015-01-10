@@ -1,1 +1,37 @@
 Welcome to the auto-parse wiki!
+
+```java
+@ParseClassName("GameScore")
+@AutoParse
+public abstract class ParseGameScore extends ParseObject implements Parcelable {
+
+  public abstract String playerName(); // getString("playerName");
+  public String playerName;            // put("playerName", name);
+
+  public abstract Integer score();
+  public Integer score;
+
+  public abstract Boolean cheatMode();
+  public Boolean cheatMode; 
+
+  public ParseGameScore commit() { // dont be abstract method
+      return this;
+  }
+
+  public static ParseGameScore create() {
+    return new AutoParse_ParseGameScore();
+  }
+}
+```
+
+The generated code about getter:
+```java
+  @Override
+  public Integer score() {
+    return _get("score", (Integer) null); // selector via overloading
+  }
+
+  public int _get(String key, Integer selector) {
+    return this.parseObject.getInt(key);
+  }
+```
