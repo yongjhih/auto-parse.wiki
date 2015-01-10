@@ -24,6 +24,24 @@ public abstract class ParseGameScore extends ParseObject implements Parcelable {
 }
 ```
 
+auto-parse scans all abstract methods in classes with @AutoPase:
+
+```java
+  public abstract Integer score();
+  ->
+  type: Integer
+  name: score
+```
+
+The generation about getter:
+
+```
+  @Override
+  public $type $name() {
+    return _get("$name", ($type) null);
+  }
+```
+
 The generated code about getter:
 
 ```java
